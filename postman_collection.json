@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "AI Product Search API",
+    "_postman_id": "abc123",
+    "description": "Product Search API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Basic Search",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=laptop"
+      }
+    },
+    {
+      "name": "Under Price",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=laptop under 50000"
+      }
+    },
+    {
+      "name": "Hindi Under",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=laptop 50000 ke andar"
+      }
+    },
+    {
+      "name": "Above Price",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=laptop 50000 se jyada"
+      }
+    },
+    {
+      "name": "Feature Search",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=mobile battery"
+      }
+    },
+    {
+      "name": "Color + Feature",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=red running shoes"
+      }
+    },
+    {
+      "name": "Pagination",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=shoes&page=1&limit=1"
+      }
+    },
+    {
+      "name": "Sorting",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/search?q=shoes&sort=low"
+      }
+    }
+  ]
+}
